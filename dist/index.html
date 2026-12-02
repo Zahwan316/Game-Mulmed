@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="NetCrimp: game edukasi simulasi pengkabelan UTP straight-through dan crossover untuk siswa Informatika dan TKJ."
+    />
+    <title>NetCrimp: Lab Teknisi Jaringan</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d332f'/%3E%3Cg fill='%23f4e9d6'%3E%3Crect x='11' y='18' width='5' height='28' rx='2'/%3E%3Crect x='19' y='18' width='5' height='28' rx='2'/%3E%3Crect x='27' y='18' width='5' height='28' rx='2'/%3E%3Crect x='35' y='18' width='5' height='28' rx='2'/%3E%3Crect x='43' y='18' width='5' height='28' rx='2'/%3E%3C/g%3E%3Cg fill='%23e0662d'%3E%3Crect x='11' y='23' width='5' height='4' rx='1'/%3E%3Crect x='27' y='36' width='5' height='4' rx='1'/%3E%3C/g%3E%3Cg fill='%232f9e62'%3E%3Crect x='19' y='28' width='5' height='4' rx='1'/%3E%3Crect x='35' y='22' width='5' height='4' rx='1'/%3E%3C/g%3E%3Cg fill='%232e6fb3'%3E%3Crect x='27' y='22' width='5' height='4' rx='1'/%3E%3Crect x='43' y='34' width='5' height='4' rx='1'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="/assets/index-CREXiXUA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BlYtf5gt.css">
+  </head>
+  <body>
+    <div class="boot-screen" id="boot-screen">
+      <div class="boot-card">
+        <div class="pin-row pin-row--large" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="boot-kicker">NetCrimp Workshop</p>
+        <p class="boot-title">Menyiapkan meja kerja</p>
+        <p class="boot-copy">Memuat alat, kabel, dan buku saku.</p>
+      </div>
+    </div>
+
+    <div class="app-shell" id="app-shell" aria-hidden="true">
+      <a class="skip-link" href="#panel">Lewati ke panel permainan</a>
+      <header class="topbar">
+        <div class="brand-lockup">
+          <p class="brand-kicker">Lab Teknisi Jaringan</p>
+          <h1 class="brand-mark">NetCrimp</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="context-tag" id="context-tag">Ruang magang</span>
+          <button class="icon-button" id="audio-toggle" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 9.5h3.2L12 5.8v12.4L7.2 14.5H4z" />
+              <path class="sound-wave" d="M15.5 8.4a5 5 0 0 1 0 7.2" />
+              <path class="sound-wave" d="M18 5.8a8.5 8.5 0 0 1 0 12.4" />
+              <path class="sound-slash" d="M15 5l6 14" />
+            </svg>
+            <span id="audio-label">Suara aktif</span>
+          </button>
+          <button class="text-button" id="home-button" type="button" hidden>Peta chapter</button>
+        </div>
+      </header>
+
+      <main class="playfield">
+        <section class="stage-frame" aria-label="Ilustrasi bengkel dan meja kerja">
+          <div id="game-stage" class="game-stage" aria-hidden="true"></div>
+          <div class="stage-note">Ilustrasi karakter dibuat sebagai placeholder vektor.</div>
+          <div class="stage-fail" id="stage-fail" hidden>
+            <strong>Ilustrasi tidak dapat dimuat.</strong>
+            <span>Kontrol permainan tetap bisa dipakai dari panel.</span>
+          </div>
+        </section>
+        <section class="panel" id="panel" tabindex="-1" aria-busy="false"></section>
+      </main>
+
+      <footer class="app-footer">
+        <p>Media pembelajaran Informatika dan TKJ. Progres disimpan di browser ini.</p>
+        <p class="footer-mark">TIA/EIA-568 · T568A · T568B</p>
+      </footer>
+    </div>
+
+    <div class="storage-banner" id="storage-banner" role="status" hidden>
+      Progres tidak dapat disimpan di browser ini. Permainan tetap bisa dimainkan sampai tab ditutup.
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="dialog" id="game-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-card">
+        <div class="dialog-header">
+          <div>
+            <p class="dialog-kicker" id="dialog-kicker">Catatan</p>
+            <h2 id="dialog-title">Judul</h2>
+          </div>
+          <button class="icon-button icon-button--close" type="button" data-close-dialog aria-label="Tutup dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+        <div class="dialog-body" id="dialog-body"></div>
+      </div>
+    </dialog>
+
+  </body>
+</html>
