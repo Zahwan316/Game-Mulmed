@@ -3,6 +3,7 @@ export const CHARACTERS = {
   sari: { id: "sari", name: "Bu Sari", role: "Staf Tata Usaha Sekolah" },
   kevin: { id: "kevin", name: "Kevin", role: "Mahasiswa dan gamer" },
   hendra: { id: "hendra", name: "Pak Hendra", role: "Kepala Lab Komputer" },
+  char1: { id: "abil", name: "Mas Abil", role: "Sesepuh teknisi dan mentor"},
 };
 
 export const CHAPTERS = [
@@ -11,38 +12,38 @@ export const CHAPTERS = [
     order: 0,
     code: "PROLOG",
     title: "Hari Pertama Magang",
-    clientId: "raka",
+    clientId: CHARACTERS.char1.id,
     expectedCableType: "STRAIGHT",
     showReferenceCard: true,
     tutorial: true,
     relation: "Ujung A ke Ujung B",
     clientMemo:
-      "Latihan dasar dari Bang Raka. Rakit satu kabel Straight-through standar T568B. Panduan urutan warna sudah tersedia di meja kerja.",
+      "Latihan dasar dari Bang " + CHARACTERS.char1.name + ". Rakit satu kabel Straight-through standar T568B. Panduan urutan warna sudah tersedia di meja kerja.",
     introDialogues: [
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "smile",
         text: "Selamat datang di NetCrimp. Sebelum pegang orderan klien, kita tes dulu skill dasar kamu.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "neutral",
         text: "Kabel UTP punya dua standar urutan warna, yaitu T568A dan T568B. Kalau kedua ujungnya memakai standar yang sama, kabel itu disebut Straight-through.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "smile",
         text: "Coba rakit satu kabel Straight standar T568B di meja kerja. Panduannya sudah kakak tempel di meja.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "neutral",
         text: "Alurnya sederhana: kupas jaket kabel, urutkan delapan kabel, pasang RJ45, lalu crimp kedua ujung. Setelah itu uji dengan LAN tester.",
       },
     ],
     outroDialogues: [
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "happy",
         text: "Nah, begitu caranya. Lampu tester menyala urut dari pin 1 sampai 8. Kamu siap menerima klien pertama.",
       },
@@ -84,7 +85,7 @@ export const CHAPTERS = [
         text: "Posisinya mau disambungkan dari PC baru ke switch utama di sudut ruangan. Kabel bawaannya kependekan.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "smile",
         text: "Ingat kata kuncinya: PC ke switch berarti dua perangkat yang berbeda jenis. Pilih tipe kabel yang tepat ya.",
       },
@@ -96,7 +97,7 @@ export const CHAPTERS = [
         text: "Alhamdulillah, komputernya langsung terhubung ke server. Terima kasih banyak dek, sangat membantu.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "smile",
         text: "Kerja bagus. Perangkat berbeda jenis memang memakai kabel Straight-through.",
       },
@@ -138,7 +139,7 @@ export const CHAPTERS = [
         text: "Di kosan lagi nggak ada router atau switch. Katanya bisa colok langsung antar komputer pakai kabel LAN ya?",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "neutral",
         text: "Menghubungkan laptop ke PC artinya dua perangkat sejenis. Jangan sampai tertukar ujung A dan ujung B-nya.",
       },
@@ -150,7 +151,7 @@ export const CHAPTERS = [
         text: "Gokil, kecepatan transfernya ngebut banget. Makasih banyak bro.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "smile",
         text: "Crossover bekerja karena pasangan pin kirim dan terima disilang. Simpan catatan itu, nanti sering dipakai.",
       },
@@ -192,7 +193,7 @@ export const CHAPTERS = [
         text: "Kemarin sempat ada yang mengganti kabel penghubungnya, tapi sepertinya salah standar urutan warna sehingga tidak terdeteksi.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "neutral",
         text: "Switch ke switch termasuk perangkat sejenis. Periksa buku saku, lalu rakit ulang kabel yang tepat tanpa kartu referensi otomatis.",
       },
@@ -204,7 +205,7 @@ export const CHAPTERS = [
         text: "Lampu indikator switch langsung hijau semua. Kerja yang sangat teliti, kamu sudah siap jadi teknisi andal.",
       },
       {
-        speakerId: "raka",
+        speakerId: CHARACTERS.char1.id,
         emotion: "smile",
         text: "Kasus darurat selesai. Ingat, ketelitian urutan pin lebih penting daripada cepat-cepat menekan tang crimping.",
       },
